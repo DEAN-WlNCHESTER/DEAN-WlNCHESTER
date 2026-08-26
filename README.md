@@ -10,5 +10,6 @@
       guns.lol</a>ㅤㅤ
     <a href="https://zombielovejuice.atabook.org/" title="send me a message.">
       Ata</a></p>
-      <p align="right"><sub>my <a href="https://github.com/thefleshcurtains">team</a>-<a href="https://github.com/therealcastiel">free</a>-<a href="https://github.com/NERDPROJECT">will</a> trio <a href="https://github.com/pt-friendships"><3</a></sub>
+      <p align="right"><sub>my <a href="https://github.com/thefleshcurtains">team</a>-<a href="https://github.com/therealcastiel">free</a>-<a href="https://github.com/NERDPROJECT">will</a> trio <a href="https://github.com/pt-friendships"><3</a></sub><br>
+      <sub>@pt-walk-of-fame @pt-hall-of-media @pt-of-awesomeness</sub>
 
